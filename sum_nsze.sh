@@ -1,3 +1,9 @@
+### Script - Calculating Total Namespaces LBA
+### Get size of all NVMe name spaces, combine to total LBA
+
+### sudo ./sum_nsze.sh /dev/nvme0
+### chmod +x sum_nsze.sh to add execution privileges
+
 #!/usr/bin/env bash
 set -euo pipefail
 
